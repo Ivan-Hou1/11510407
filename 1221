@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html><head>
+    <meta charset="UTF-8">
+    <title>作業專案</title>
+    <style>
+    #map{
+        width: 160px;
+        height:160px;
+        border:solid 1px blue;
+    }
+    .circle{
+        width:20px;
+        height:20px;
+        background-color: blue;
+    }
+    
+    @keyframes big{
+        0%{width:20px;
+        height:20px;}
+        100%{width:160px;
+        height:135px;}
+    }
+    </style>
+    <script>
+    function run(){
+    let c=document.getElementById("circle").style.animation="big 3S forwards linear";
+    }
+    function game_over(){
+    let b=document.getElementById("circle");
+    }
+    </script>
+</head>
+<body>
+    <div id="map">
+        <button onclick="run();" >開始</button>
+        <button onclick="game_over();">結束</button>
+        <div id="circle" class="circle"></div>
+    </div>
+</body>
+</html>
